@@ -1,0 +1,1138 @@
+{
+  "diputados": [
+    {
+      "name": "Doña María del Carmen Andeme Ela",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales",
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/female/Maria%20Inmaculada%20Avomo%20Obama.jpg",
+      "district": "Mongomo"
+    },
+    {
+      "name": "Don Agustín Massoko Abegue",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/Mandombe%20.webp",
+      "district": "Luba"
+    },
+    {
+      "name": "Doña Felisa Amadi Suakin",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/female/47f6209c-4a34-5b82-a98e-42b83306471a%20(1).jpg",
+      "district": "Bata"
+    },
+    {
+      "name": "Don Gabriel Pedro Ndong Lwanga",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales",
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/juan.webp",
+      "district": "Evinayong"
+    },
+    {
+      "name": "Don Tomás Mba Monabang",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg",
+      "district": "Ebebiyin"
+    },
+    {
+      "name": "Don David Mba Edu",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Gabriel%20Epiko%20Massoko.jpg",
+      "district": "Mongomo"
+    },
+    {
+      "name": "Don Manuel Doria Bochoboto",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente",
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/Santiago%20Abaga%20Nchama.jpg",
+      "district": "Annobón"
+    },
+    {
+      "name": "Doña Filiberta Pilar Bekari Jandu",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/47f6209c-4a34-5b82-a98e-42b83306471a.jpg",
+      "district": "Malabo"
+    },
+    {
+      "name": "Doña Eugenia Boko Babeko",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/female/Maria%20Inmaculada%20Avomo%20Obama.jpg",
+      "district": "Luba"
+    },
+    {
+      "name": "Don Juan José Alais Esin",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Juventud y Empleo",
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/african-american-employee-typing-laptop-happy-positive-blogger-guy-glasses-sitting-desk-writing-213944961.webp",
+      "district": "Bata"
+    },
+    {
+      "name": "Don Teobaldo Nchaso Matomba",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e962a060e99cd69ebf5a6df24a6d76ada3c60c4069605e933df4763a5cb54048899737e19d0b88fda7271e3899f3d08e4.jpeg",
+      "district": "Evinayong"
+    },
+    {
+      "name": "Doña María Leonor Bula Epam Biribe",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/female/Carla%20Ndong%20Avomo%20.jpg",
+      "district": "Ebebiyin"
+    },
+    {
+      "name": "Doña Rimmé Bosio Riokalo",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes",
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/female/marina.jpg",
+      "district": "Mongomo"
+    },
+    {
+      "name": "Don Pelayo Eribo Kubakuba",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/jaime.webp",
+      "district": "Annobón"
+    },
+    {
+      "name": "Don Gaudencio Mohaba Mesu",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg",
+      "district": "Malabo"
+    },
+    {
+      "name": "Doña Amparo Mele Kolifa",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Defensa y Seguridad",
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/female/istockphoto-854972852-612x612.jpg",
+      "district": "Luba"
+    },
+    {
+      "name": "Don Anselmo Sepa Mbamuala",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e66c6a6357417bcb86153fcbe1ecf7134d837e34618a186cdadd2647e9bc0bbc4bfbc87f75cd0c42324352ef6c429e9b7.jpeg",
+      "district": "Bata"
+    },
+    {
+      "name": "Don José Antonio Fernández Menéndez",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/10f1907b-2567-564d-b1ad-0ade96af1083.jpg",
+      "district": "Evinayong"
+    },
+    {
+      "name": "Don Venancio Kami Mocata",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales",
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/Anselmo%20Medina%20Sisa.jpg",
+      "district": "Ebebiyin"
+    },
+    {
+      "name": "Doña Victoria Echuaca Loheto",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/Jessica%20Esono%20Obama.jpg",
+      "district": "Mongomo"
+    },
+    {
+      "name": "Doña Adoración Salas Chonco",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/female/jovita.webp",
+      "district": "Annobón"
+    },
+    {
+      "name": "Don Crescencio Tamarite Castaño",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales",
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/portrait-of-happy-young-african-male-employee-posing-in-office-2G380NH.jpg",
+      "district": "Malabo"
+    },
+    {
+      "name": "Don Dámaso Coral Zamora",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/conductor.webp",
+      "district": "Luba"
+    },
+    {
+      "name": "Doña Mónica Angué Ngua Nchama",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/female/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e1100923c7f61b5f47b672810f2b7a26e63944db82a978b5e3aad57519ffde795536ef9574b392a38b475651047ddc952.jpeg",
+      "district": "Bata"
+    },
+    {
+      "name": "Don Alfredo Mitogo Mitogo Ada",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas",
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/francisco.webp",
+      "district": "Evinayong"
+    },
+    {
+      "name": "Doña Lucía Silvia Nzambi Bakale",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/47f6209c-4a34-5b82-a98e-42b83306471a%20(1).jpg",
+      "district": "Ebebiyin"
+    },
+    {
+      "name": "Doña Agustina Mangué Nguema Mokuy",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/female/47f6209c-4a34-5b82-a98e-42b83306471a.jpg",
+      "district": "Mongomo"
+    },
+    {
+      "name": "Don Juan Roku Enumbie",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación",
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/Mandombe%20.webp",
+      "district": "Annobón"
+    },
+    {
+      "name": "Don Crispín Engono Nguema",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/juan.webp",
+      "district": "Malabo"
+    },
+    {
+      "name": "Don Miguel Mba Nzang Mikue",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg",
+      "district": "Luba"
+    },
+    {
+      "name": "Don Matías Ntutumu Ayi",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto",
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/Gabriel%20Epiko%20Massoko.jpg",
+      "district": "Bata"
+    },
+    {
+      "name": "Don Francisco Nve Nsogo",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/Santiago%20Abaga%20Nchama.jpg",
+      "district": "Evinayong"
+    },
+    {
+      "name": "Don Santiago Esua Nko",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/african-american-employee-typing-laptop-happy-positive-blogger-guy-glasses-sitting-desk-writing-213944961.webp",
+      "district": "Ebebiyin"
+    },
+    {
+      "name": "Don Ramiro Pedro Nsue Nfumu",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales",
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e962a060e99cd69ebf5a6df24a6d76ada3c60c4069605e933df4763a5cb54048899737e19d0b88fda7271e3899f3d08e4.jpeg",
+      "district": "Mongomo"
+    },
+    {
+      "name": "Don Reginaldo Esono Afugu",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/jaime.webp",
+      "district": "Annobón"
+    },
+    {
+      "name": "Don Benjamín Tapia Ndjamba Namabal",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg",
+      "district": "Malabo"
+    },
+    {
+      "name": "Don José Antonio Esono Abeso Makina",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente",
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e66c6a6357417bcb86153fcbe1ecf7134d837e34618a186cdadd2647e9bc0bbc4bfbc87f75cd0c42324352ef6c429e9b7.jpeg",
+      "district": "Luba"
+    },
+    {
+      "name": "Don Eusebio Epiko Penda",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/10f1907b-2567-564d-b1ad-0ade96af1083.jpg",
+      "district": "Bata"
+    },
+    {
+      "name": "Don José Antonio Esono Obiang",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Anselmo%20Medina%20Sisa.jpg",
+      "district": "Evinayong"
+    },
+    {
+      "name": "Doña Juanita Nse Mesie Asue",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Juventud y Empleo",
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/female/Maria%20Inmaculada%20Avomo%20Obama.jpg",
+      "district": "Ebebiyin"
+    },
+    {
+      "name": "Don Pedro Ondo Mitogo",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/portrait-of-happy-young-african-male-employee-posing-in-office-2G380NH.jpg",
+      "district": "Añisok"
+    },
+    {
+      "name": "Don Metodio Mba Nsogo Mangué",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/conductor.webp",
+      "district": "Annobón"
+    },
+    {
+      "name": "Doña María Goretti Mangué Etoho",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes",
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/female/Carla%20Ndong%20Avomo%20.jpg",
+      "district": "Malabo"
+    },
+    {
+      "name": "Don Valentín Nzambi Eyenga",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/francisco.webp",
+      "district": "Luba"
+    },
+    {
+      "name": "Don Florencio Gerardo Ondo Ekang",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Mandombe%20.webp",
+      "district": "Bata"
+    },
+    {
+      "name": "Doña Benigna Otugu Ndong Ñengono",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Defensa y Seguridad",
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/female/marina.jpg",
+      "district": "Niefang"
+    },
+    {
+      "name": "Don Luis Mansogo Alo Abeso",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/juan.webp",
+      "district": "Ebebiyin"
+    },
+    {
+      "name": "Don Amancio Mitogo Nse Afang",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg",
+      "district": "Añisok"
+    },
+    {
+      "name": "Don José Pablo Nvo Owono Aviri",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales",
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/Gabriel%20Epiko%20Massoko.jpg",
+      "district": "Annobón"
+    },
+    {
+      "name": "Doña Maripaz Ayaba Ona",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/istockphoto-854972852-612x612.jpg",
+      "district": "Malabo"
+    },
+    {
+      "name": "Don Gregorio Esono Miko",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Santiago%20Abaga%20Nchama.jpg",
+      "district": "Luba"
+    },
+    {
+      "name": "Don Jesús María Obiang Obiang",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales",
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/african-american-employee-typing-laptop-happy-positive-blogger-guy-glasses-sitting-desk-writing-213944961.webp",
+      "district": "Bata"
+    },
+    {
+      "name": "Doña Fuencisla Esono Alogo",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/female/Jessica%20Esono%20Obama.jpg",
+      "district": "Niefang"
+    },
+    {
+      "name": "Don Salvador Nguema Mangué",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e962a060e99cd69ebf5a6df24a6d76ada3c60c4069605e933df4763a5cb54048899737e19d0b88fda7271e3899f3d08e4.jpeg",
+      "district": "Mikomeseng"
+    },
+    {
+      "name": "Don Reginaldo Asu Mangué",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas",
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/jaime.webp",
+      "district": "Añisok"
+    },
+    {
+      "name": "Doña Felicitas Samuel Ndong Mangué",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/jovita.webp",
+      "district": "Annobón"
+    },
+    {
+      "name": "Doña Pelagia Osa Ecoro",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/female/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e1100923c7f61b5f47b672810f2b7a26e63944db82a978b5e3aad57519ffde795536ef9574b392a38b475651047ddc952.jpeg",
+      "district": "Malabo"
+    },
+    {
+      "name": "Doña Genoveva Nkara Owono Mekina",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación",
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/female/47f6209c-4a34-5b82-a98e-42b83306471a%20(1).jpg",
+      "district": "Luba"
+    },
+    {
+      "name": "Don Constantino Obiang Esono Ayingono",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg",
+      "district": "Mbini"
+    },
+    {
+      "name": "Don Salvador Ela Ndong Mibuy",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e66c6a6357417bcb86153fcbe1ecf7134d837e34618a186cdadd2647e9bc0bbc4bfbc87f75cd0c42324352ef6c429e9b7.jpeg",
+      "district": "Niefang"
+    },
+    {
+      "name": "Don Antonio Ndong Nfa Mibuy",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto",
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/10f1907b-2567-564d-b1ad-0ade96af1083.jpg",
+      "district": "Mikomeseng"
+    },
+    {
+      "name": "Don Gabriel Bee Ndong Mangué",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/Anselmo%20Medina%20Sisa.jpg",
+      "district": "Añisok"
+    },
+    {
+      "name": "Don Francisco Asumu Bikuy Ayetebe",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/portrait-of-happy-young-african-male-employee-posing-in-office-2G380NH.jpg",
+      "district": "Annobón"
+    },
+    {
+      "name": "Doña Prisca Nchama Ndong",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales",
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/female/47f6209c-4a34-5b82-a98e-42b83306471a.jpg",
+      "district": "Baney"
+    },
+    {
+      "name": "Don Jesús Evuy Monsuy Nsue",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/conductor.webp",
+      "district": "Luba"
+    },
+    {
+      "name": "Don Santiago Ondo Esono Mbengono",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/francisco.webp",
+      "district": "Mbini"
+    },
+    {
+      "name": "Doña Isabel Eraul Ivina",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto",
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/female/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e1100923c7f61b5f47b672810f2b7a26e63944db82a978b5e3aad57519ffde795536ef9574b392a38b475651047ddc952.jpeg",
+      "district": "Malabo"
+    },
+    {
+      "name": "Don Leoncio Amada Nze Nlang",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/Mandombe%20.webp",
+      "district": "Mikomeseng"
+    },
+    {
+      "name": "Doña Trinidad Bengobesaman",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/female/Carla%20Ndong%20Avomo%20.jpg",
+      "district": "Nsork"
+    },
+    {
+      "name": "Don Eulogio Mongoro Mañana",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Juventud y Empleo",
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/juan.webp",
+      "district": "Annobón"
+    },
+    {
+      "name": "Don Jerónimo Osa Osa Ekoro",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg",
+      "district": "Baney"
+    },
+    {
+      "name": "Don Santiago Nsobeya Barreiros",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Gabriel%20Epiko%20Massoko.jpg",
+      "district": "Luba"
+    },
+    {
+      "name": "Don José Venancio Eyene Ona",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes",
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/Santiago%20Abaga%20Nchama.jpg",
+      "district": "Mbini"
+    },
+    {
+      "name": "Doña Enriqueta Nse Miko",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/marina.jpg",
+      "district": "Niefang"
+    },
+    {
+      "name": "Doña Pelagia Abeso Tomo",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/female/istockphoto-854972852-612x612.jpg",
+      "district": "Mikomeseng"
+    },
+    {
+      "name": "Don Luis Edjang Nkumu",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Defensa y Seguridad",
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/african-american-employee-typing-laptop-happy-positive-blogger-guy-glasses-sitting-desk-writing-213944961.webp",
+      "district": "Akonibe"
+    },
+    {
+      "name": "Don José Mba Obama Bendomo",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e962a060e99cd69ebf5a6df24a6d76ada3c60c4069605e933df4763a5cb54048899737e19d0b88fda7271e3899f3d08e4.jpeg",
+      "district": "Annobón"
+    },
+    {
+      "name": "Don Diosdado Vicente Nsue Milang",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/jaime.webp",
+      "district": "Baney"
+    },
+    {
+      "name": "Don Eugenio Nse Obiang",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales",
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg",
+      "district": "Luba"
+    },
+    {
+      "name": "Doña Magdalena Eyenga Nsue",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/Jessica%20Esono%20Obama.jpg",
+      "district": "Cogo"
+    },
+    {
+      "name": "Don Santiago Casto Nvono Bibang",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e66c6a6357417bcb86153fcbe1ecf7134d837e34618a186cdadd2647e9bc0bbc4bfbc87f75cd0c42324352ef6c429e9b7.jpeg",
+      "district": "Akurenam"
+    },
+    {
+      "name": "Don Federico Abaga Ondo",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales",
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/10f1907b-2567-564d-b1ad-0ade96af1083.jpg",
+      "district": "Nsok-Nsomo"
+    },
+    {
+      "name": "Don Silvestre Mangué Abaga Eyang",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/Anselmo%20Medina%20Sisa.jpg",
+      "district": "Akonibe"
+    },
+    {
+      "name": "Don Juan Fernando Nvara Engonga",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/portrait-of-happy-young-african-male-employee-posing-in-office-2G380NH.jpg",
+      "district": "Annobón"
+    },
+    {
+      "name": "Don Santiago Nguema Abaga Abeso",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas",
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/conductor.webp",
+      "district": "Baney"
+    },
+    {
+      "name": "Don Bernardo Abaga Ndong Maye",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/francisco.webp",
+      "district": "Luba"
+    },
+    {
+      "name": "Don Feliciano Nvo Oluy",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Mandombe%20.webp",
+      "district": "Cogo"
+    },
+    {
+      "name": "Don Jesús Mba Nguema Ntongono",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación",
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/juan.webp",
+      "district": "Akurenam"
+    },
+    {
+      "name": "Doña Gloria Ada Mba Nchama",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/female/jovita.webp",
+      "district": "Nsok-Nsomo"
+    },
+    {
+      "name": "Don Tomás Mesi Ndong Mibuy",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg",
+      "district": "Akonibe"
+    },
+    {
+      "name": "Doña Josefina Medja Nseng Mangué",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto",
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/female/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e1100923c7f61b5f47b672810f2b7a26e63944db82a978b5e3aad57519ffde795536ef9574b392a38b475651047ddc952.jpeg",
+      "district": "Annobón"
+    },
+    {
+      "name": "Doña Belinda Ondo Nchama",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/47f6209c-4a34-5b82-a98e-42b83306471a%20(1).jpg",
+      "district": "Riaba"
+    },
+    {
+      "name": "Don Juan Nzambo Ondo Andeme",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Gabriel%20Epiko%20Massoko.jpg",
+      "district": "Luba"
+    },
+    {
+      "name": "Doña Consuelo Ondo Nsang",
+      "party": "PDGE-coalición",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales",
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/female/47f6209c-4a34-5b82-a98e-42b83306471a.jpg",
+      "district": "Cogo"
+    },
+    {
+      "name": "Don Carmelo Nguema Ntutumu",
+      "party": "PDGE-coalición",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/Santiago%20Abaga%20Nchama.jpg",
+      "district": "Akurenam"
+    },
+    {
+      "name": "Doña Graciela Ayingono Edo Mbang",
+      "party": "PDGE-coalición",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/female/Maria%20Inmaculada%20Avomo%20Obama.jpg",
+      "district": "Nsok-Nsomo"
+    },
+    {
+      "name": "Don Juan Benito Monsuy Edu Ayingono",
+      "party": "PDGE-coalición",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente",
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/african-american-employee-typing-laptop-happy-positive-blogger-guy-glasses-sitting-desk-writing-213944961.webp",
+      "district": "Djibloho"
+    },
+    {
+      "name": "Don José Mbo Abeso Abegue",
+      "party": "PDGE-coalición",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e962a060e99cd69ebf5a6df24a6d76ada3c60c4069605e933df4763a5cb54048899737e19d0b88fda7271e3899f3d08e4.jpeg",
+      "district": "Annobón"
+    },
+    {
+      "name": "Don José Emilio Ndong Masie",
+      "party": "PDGE-coalición",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/jaime.webp",
+      "district": "Riaba"
+    },
+    {
+      "name": "Don Sebastián Micha Mangué Ngui",
+      "party": "PDGE-coalición",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Juventud y Empleo",
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg",
+      "district": "Luba"
+    }
+  ]
+}

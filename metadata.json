@@ -1,0 +1,7 @@
+{
+  "name": "Parla - Parlamento de Guinea Ecuatorial",
+  "description": "A comprehensive Human Resources and Legislative Database application for the Parliament of Equatorial Guinea, featuring member tracking, committee management, and AI-powered legislative insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

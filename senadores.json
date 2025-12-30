@@ -1,0 +1,772 @@
+{
+  "natos": [
+    {
+      "name": "Doña Teresa Efua Asangono",
+      "party": "CPDS",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/female/Carla%20Ndong%20Avomo%20.jpg"
+    },
+    {
+      "name": "Don Ángel Serafín Seriche Dougan Malabo",
+      "party": "CI",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e66c6a6357417bcb86153fcbe1ecf7134d837e34618a186cdadd2647e9bc0bbc4bfbc87f75cd0c42324352ef6c429e9b7.jpeg"
+    },
+    {
+      "name": "Don Salomón Nguema Owono",
+      "party": "UCD",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes",
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/10f1907b-2567-564d-b1ad-0ade96af1083.jpg"
+    },
+    {
+      "name": "Florencio Maye Ela",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/Anselmo%20Medina%20Sisa.jpg"
+    }
+  ],
+  "designados": [
+    {
+      "name": "Don Nicolás Utondji Akapo",
+      "party": "PDGE",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/portrait-of-happy-young-african-male-employee-posing-in-office-2G380NH.jpg"
+    },
+    {
+      "name": "Don Gregorio Boho Camo",
+      "party": "PDGE",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Defensa y Seguridad",
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/conductor.webp"
+    },
+    {
+      "name": "Don Ángel Mokara Moleila",
+      "party": "PDGE",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/francisco.webp"
+    },
+    {
+      "name": "Don Secundino Nvono Avomo",
+      "party": "PDGE",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Mandombe%20.webp"
+    },
+    {
+      "name": "Don Crispín Jaime Sangale Rondo",
+      "party": "PDGE",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales",
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/juan.webp"
+    },
+    {
+      "name": "Doña Raimunda Ayeto Esono",
+      "party": "PDGE",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/marina.jpg"
+    },
+    {
+      "name": "Don Agustín Ndong Ona Mibuy",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg"
+    },
+    {
+      "name": "Doña Pilar Asangono Osa",
+      "party": "PDGE",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales",
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/female/istockphoto-854972852-612x612.jpg"
+    },
+    {
+      "name": "Don Teodoromiro Nse Mangue",
+      "party": "PDGE",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/Gabriel%20Epiko%20Massoko.jpg"
+    },
+    {
+      "name": "Don Elías Ovono Nguema",
+      "party": "PDGE",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Santiago%20Abaga%20Nchama.jpg"
+    },
+    {
+      "name": "Doña Emiliana Nchama Ndong",
+      "party": "PDGE",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas",
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/female/Jessica%20Esono%20Obama.jpg"
+    },
+    {
+      "name": "Doña Eulalia Esono Bindang",
+      "party": "PDGE",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/jovita.webp"
+    },
+    {
+      "name": "Don Deogracias Kung Nsue",
+      "party": "PDGE",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/african-american-employee-typing-laptop-happy-positive-blogger-guy-glasses-sitting-desk-writing-213944961.webp"
+    },
+    {
+      "name": "Don Deogracias Pedro Bueriberi Edu",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación",
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e962a060e99cd69ebf5a6df24a6d76ada3c60c4069605e933df4763a5cb54048899737e19d0b88fda7271e3899f3d08e4.jpeg"
+    },
+    {
+      "name": "Don Eduardo Mba Bakale",
+      "party": "PDGE",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/jaime.webp"
+    }
+  ],
+  "electos": [
+    {
+      "name": "Don Vicente Rodríguez Siosa",
+      "party": "PDGE",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg"
+    },
+    {
+      "name": "Doña Pastora Ntutumu Santalices",
+      "party": "CPDS",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto",
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/female/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e1100923c7f61b5f47b672810f2b7a26e63944db82a978b5e3aad57519ffde795536ef9574b392a38b475651047ddc952.jpeg"
+    },
+    {
+      "name": "Don Enrique Mercader Costa",
+      "party": "CI",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e66c6a6357417bcb86153fcbe1ecf7134d837e34618a186cdadd2647e9bc0bbc4bfbc87f75cd0c42324352ef6c429e9b7.jpeg"
+    },
+    {
+      "name": "Don Alfonso Nsue Mokuy",
+      "party": "UCD",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/10f1907b-2567-564d-b1ad-0ade96af1083.jpg"
+    },
+    {
+      "name": "Doña María Coloma Edjang Mbengono",
+      "party": "PDGE",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales",
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/female/47f6209c-4a34-5b82-a98e-42b83306471a%20(1).jpg"
+    },
+    {
+      "name": "Doña Eulalia Envo Bela",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/female/47f6209c-4a34-5b82-a98e-42b83306471a.jpg"
+    },
+    {
+      "name": "Don Antonio Pedro Oliveira Borupu",
+      "party": "PDGE",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Anselmo%20Medina%20Sisa.jpg"
+    },
+    {
+      "name": "Don Ilidio Boya Riochi",
+      "party": "PDGE",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente",
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/portrait-of-happy-young-african-male-employee-posing-in-office-2G380NH.jpg"
+    },
+    {
+      "name": "Don Manuel Sañaba Silochi",
+      "party": "PDGE",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/conductor.webp"
+    },
+    {
+      "name": "Doña Purificación Buari Lasakero",
+      "party": "PDGE",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/female/Maria%20Inmaculada%20Avomo%20Obama.jpg"
+    },
+    {
+      "name": "Don Plácido Erimola Meneses",
+      "party": "PDGE",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Juventud y Empleo",
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/francisco.webp"
+    },
+    {
+      "name": "Don Vicente Ehate Tomi",
+      "party": "PDGE",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/Mandombe%20.webp"
+    },
+    {
+      "name": "Don Anastasio Asumu Mum Muñoz",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/juan.webp"
+    },
+    {
+      "name": "Don Teodoro Nguema Obiang Mangué",
+      "party": "PDGE",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes",
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg"
+    },
+    {
+      "name": "Don Exuperancio Ndong Nsi",
+      "party": "PDGE",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/Gabriel%20Epiko%20Massoko.jpg"
+    },
+    {
+      "name": "Don Avelino Mocache Mehenga",
+      "party": "PDGE",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Santiago%20Abaga%20Nchama.jpg"
+    },
+    {
+      "name": "Doña Anita Mbasogo Obiang",
+      "party": "PDGE",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Defensa y Seguridad",
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/female/Carla%20Ndong%20Avomo%20.jpg"
+    },
+    {
+      "name": "José Antonio Elomba Viñas",
+      "party": "PDGE",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/african-american-employee-typing-laptop-happy-positive-blogger-guy-glasses-sitting-desk-writing-213944961.webp"
+    },
+    {
+      "name": "Don Antonio Pascual Oko Ebobo",
+      "party": "PDGE",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e962a060e99cd69ebf5a6df24a6d76ada3c60c4069605e933df4763a5cb54048899737e19d0b88fda7271e3899f3d08e4.jpeg"
+    },
+    {
+      "name": "Doña María Jesús Nkara Owono",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales",
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/female/marina.jpg"
+    },
+    {
+      "name": "Don Tomás Mecheba Fernández Galilea",
+      "party": "PDGE",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/jaime.webp"
+    },
+    {
+      "name": "Doña Nuria Lucía Beholi Epesi",
+      "party": "CPDS",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/female/istockphoto-854972852-612x612.jpg"
+    },
+    {
+      "name": "Don Francisco Mercader Ubendju",
+      "party": "CI",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales",
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg"
+    },
+    {
+      "name": "Don Marcos Nse Nse",
+      "party": "UCD",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e66c6a6357417bcb86153fcbe1ecf7134d837e34618a186cdadd2647e9bc0bbc4bfbc87f75cd0c42324352ef6c429e9b7.jpeg"
+    },
+    {
+      "name": "Don María Flavia Mba Obono",
+      "party": "PDGE",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/10f1907b-2567-564d-b1ad-0ade96af1083.jpg"
+    },
+    {
+      "name": "Don Domingo Antonio Nve Mba",
+      "party": "PDGE",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas",
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/Anselmo%20Medina%20Sisa.jpg"
+    },
+    {
+      "name": "Don Andrés Jorge Mbomio Nsem Aboa",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/portrait-of-happy-young-african-male-employee-posing-in-office-2G380NH.jpg"
+    },
+    {
+      "name": "Don Saturnino Oke Esono",
+      "party": "PDGE",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/conductor.webp"
+    },
+    {
+      "name": "Don Heriberto Meko Mbengono",
+      "party": "PDGE",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación",
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/francisco.webp"
+    },
+    {
+      "name": "Don Atanasio Ela Ntugu Nsa",
+      "party": "PDGE",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/Mandombe%20.webp"
+    },
+    {
+      "name": "Don Salvador Esono Nchama",
+      "party": "PDGE",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/juan.webp"
+    },
+    {
+      "name": "Don Leoncio Feliciano Esono Nze",
+      "party": "PDGE",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto",
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg"
+    },
+    {
+      "name": "Don José Domingo Ndong Bacale Ayetebe",
+      "party": "PDGE",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/Gabriel%20Epiko%20Massoko.jpg"
+    },
+    {
+      "name": "Don Teodoro Biyogo Nsue Okomo",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Santiago%20Abaga%20Nchama.jpg"
+    },
+    {
+      "name": "Don Demetrio Elo Ndong Nsefumu",
+      "party": "PDGE",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales",
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/african-american-employee-typing-laptop-happy-positive-blogger-guy-glasses-sitting-desk-writing-213944961.webp"
+    },
+    {
+      "name": "Don Armando Ela Nsue Mengué",
+      "party": "PDGE",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e962a060e99cd69ebf5a6df24a6d76ada3c60c4069605e933df4763a5cb54048899737e19d0b88fda7271e3899f3d08e4.jpeg"
+    },
+    {
+      "name": "Doña Jesusa Obono Engono",
+      "party": "PDGE",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/female/Jessica%20Esono%20Obama.jpg"
+    },
+    {
+      "name": "Don Agustín Nze Nfumu",
+      "party": "PDGE",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente",
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/jaime.webp"
+    },
+    {
+      "name": "Doña Angelina Ada Ondo",
+      "party": "PDGE",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/female/jovita.webp"
+    },
+    {
+      "name": "Don Judas Tadeo Ela Babi",
+      "party": "PDGE",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg"
+    },
+    {
+      "name": "Don Gustavo Ndong Edu Akumu",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Juventud y Empleo",
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e66c6a6357417bcb86153fcbe1ecf7134d837e34618a186cdadd2647e9bc0bbc4bfbc87f75cd0c42324352ef6c429e9b7.jpeg"
+    },
+    {
+      "name": "Don Carlos Eyi Obama Nsang",
+      "party": "CPDS",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/10f1907b-2567-564d-b1ad-0ade96af1083.jpg"
+    },
+    {
+      "name": "Don Martín Crisantos Ebe Mba",
+      "party": "CI",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/Anselmo%20Medina%20Sisa.jpg"
+    },
+    {
+      "name": "Don Jaime Ela Ndong Nzang",
+      "party": "UCD",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes",
+        "Comisión de Defensa y Seguridad"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/portrait-of-happy-young-african-male-employee-posing-in-office-2G380NH.jpg"
+    },
+    {
+      "name": "Don Celestino Mbomio Akieme",
+      "party": "PDGE",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/conductor.webp"
+    },
+    {
+      "name": "Don Domingo Mituy Edjang",
+      "party": "PDGE",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/francisco.webp"
+    },
+    {
+      "name": "Don Paulino Mbo Obama Masie",
+      "party": "PDGE",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Defensa y Seguridad",
+        "Comisión de Energía y Recursos Naturales"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/Mandombe%20.webp"
+    },
+    {
+      "name": "Don Marcelino Asumu Nsue Okomo",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Agricultura, Ganadería y Medio Ambiente"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/juan.webp"
+    },
+    {
+      "name": "Doña Antonina Miko Mikue",
+      "party": "PDGE",
+      "province": "Centro Sur",
+      "committees": [
+        "Comisión de Asuntos Exteriores y Cooperación"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/female/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e1100923c7f61b5f47b672810f2b7a26e63944db82a978b5e3aad57519ffde795536ef9574b392a38b475651047ddc952.jpeg"
+    },
+    {
+      "name": "Don Ángel Masie Mibuy",
+      "party": "PDGE",
+      "province": "Kie-Ntem",
+      "committees": [
+        "Comisión de Energía y Recursos Naturales",
+        "Comisión de Asuntos Jurídicos e Institucionales"
+      ],
+      "joinedDate": "2013-05-15",
+      "photoUrl": "/images/fotos_funcionarios/male/Luis%20Bioko%20Dougan.jpg"
+    },
+    {
+      "name": "Don Francisco Mba Olo Bahomonde",
+      "party": "PDGE",
+      "province": "Wele-Nzas",
+      "committees": [
+        "Comisión de Juventud y Empleo"
+      ],
+      "joinedDate": "2016-03-05",
+      "photoUrl": "/images/fotos_funcionarios/male/Gabriel%20Epiko%20Massoko.jpg"
+    },
+    {
+      "name": "Don Antonio Javier Nguema Nchama",
+      "party": "PDGE",
+      "province": "Annobón",
+      "committees": [
+        "Comisión de Economía, Comercio, Hacienda y Presupuesto"
+      ],
+      "joinedDate": "2017-11-20",
+      "photoUrl": "/images/fotos_funcionarios/male/Santiago%20Abaga%20Nchama.jpg"
+    },
+    {
+      "name": "Don Matusalén Oburu Ondo Penda",
+      "party": "PDGE",
+      "province": "Bioko Norte",
+      "committees": [
+        "Comisión de Asuntos Jurídicos e Institucionales",
+        "Comisión de Infraestructuras, Transportes y Obras Públicas"
+      ],
+      "joinedDate": "2019-06-10",
+      "photoUrl": "/images/fotos_funcionarios/male/african-american-employee-typing-laptop-happy-positive-blogger-guy-glasses-sitting-desk-writing-213944961.webp"
+    },
+    {
+      "name": "Don Fortunato Ofa Mbo Nchama",
+      "party": "PDGE",
+      "province": "Bioko Sur",
+      "committees": [
+        "Comisión de Educación, Cultura y Deportes"
+      ],
+      "joinedDate": "2021-09-14",
+      "photoUrl": "/images/fotos_funcionarios/male/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6e962a060e99cd69ebf5a6df24a6d76ada3c60c4069605e933df4763a5cb54048899737e19d0b88fda7271e3899f3d08e4.jpeg"
+    },
+    {
+      "name": "Don Florentino Ncogo Ndong",
+      "party": "PDGE",
+      "province": "Litoral",
+      "committees": [
+        "Comisión de Sanidad y Asuntos Sociales"
+      ],
+      "joinedDate": "2022-12-01",
+      "photoUrl": "/images/fotos_funcionarios/male/jaime.webp"
+    }
+  ]
+}
